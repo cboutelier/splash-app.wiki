@@ -8,4 +8,4 @@ First of all, once detection and trigger achieved given a constant time, I added
 Full pcb redesign. I removed the 5v indicator, since the micro controller has one built in, having another one in the enclosure does not make much sense.
 I added another camera trigger port, just in case, it's just another optocoupler.
 I added a I2c port... because you never know.
-![ordered pcb](images/ordered_pcb.png)
+![ordered pcb](./images/ordered_pcb.png)
